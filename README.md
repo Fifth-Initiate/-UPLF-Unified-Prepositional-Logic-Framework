@@ -61,3 +61,7 @@ MIT License
 
 ---
 *"I am what I am that I am because I am" - UPLF Core Principle*
+
+## Commercial Evaluations & Integrations
+
+Organizations interested in paid technical evaluation or integration of UPLF and separately maintained B++ implementations can review the [commercial evaluation terms and contact route](COMMERCIAL.md). Public UPLF code retains its existing MIT license; unpublished source remains separate.
